@@ -1,0 +1,142 @@
+{
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "regions" : ["Forest", "Castle", "Kakariko", "Hyrule Field", "Death Mountain", "Zora's Domain", "Gerudo Valley"],
+    "locations": [
+        {
+        "location_id": "KF",
+        "location_name": "Kokiri Forest",
+        "region": "Forest",
+        "entrances": [
+            {
+                "id": "0x000",
+                "name": "Kokiri Forest Exit to Lost Woods Bridge",
+                "spoilerLog_id": "Kokiri Forest -> LW Bridge From Forest",
+                "description": "Exit located to the West of the Forest. In Vainilla, this entrance is locked by a Kokiri until Kokiri Emerald is acquired.",
+                "type": "Overworld",
+                "image": "",
+                "requirements": ["Open_Forest", "Closed_Deku", "Defeat_Gohma"]
+            },
+            {
+                "id": "0x000",
+                "name": "Kokiri Forest Exit to Lost Woods",
+                "spoilerLog_id": "Kokiri Forest -> Lost Woods",
+                "description": "Exit located over the climbable hill at Nort of Kokiri Forest",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            }
+            ]
+        },
+        {
+        "location_id": "LWB",
+        "location_name": "Lost Woods Bridge",
+        "region": "Forest",
+        "entrances": [
+            {
+                "id": "0x000",
+                "name": "Lost Woods Bridge Exit to Kokiri Forest",
+                "spoilerLog_id": "LW Bridge -> Kokiri Forest",
+                "description": "East exit, heading to Kokiri Forest",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            },
+                        {
+                "id": "0x000",
+                "name": "Lost Woods Bridge Exit to Hyrule Field",
+                "spoilerLog_id": "LW Bridge -> Hyrule Field",
+                "description": "West Exit, heading to Hyrule Field",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            }
+        ]  
+        },
+        {
+        "location_id": "LW",
+        "location_name": "Lost Woods",
+        "region": "Forest",
+        "entrances": [
+            {
+                "id": "0x000",
+                "name": "Lost Woods Exit to Kokiri Forest",
+                "spoilerLog_id": "LW Forest Exit -> Kokiri Forest",
+                "description": "Any tree trunk entrance, except for the one leading to Sacred Forest Meadow.",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            },
+            {
+                "id": "0x000",
+                "name": "Lost Woods Warp to Goron City",
+                "spoilerLog_id": "Lost Woods -> GC Woods Warp'",
+                "description": "Stone Doorway in the middle of the woods.",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            },
+            {
+                "id": "0x000",
+                "name": "Lost Woods Warp to Zora River",
+                "spoilerLog_id": "Lost Woods -> Zora River'",
+                "description": "Underwater stone entrance in the middle of the woods",
+                "type": "Overworld",
+                "image": "",
+                "requirements": ["Silver_Scale"]
+            },
+            {
+                "id": "0x000",
+                "name": "Lost Woods Entrance to Sacred Forest Meadow",
+                "spoilerLog_id": "LW Beyond Mido -> SFM Entryway",
+                "description": "Tree Trunk Entrance deep inside the woods",
+                "type": "Overworld",
+                "image": "",
+                "requirements": ["Saria_Song_Adult"]
+            }
+
+        ]
+        },
+        {
+        "location_id": "SFM",
+        "location_name": "Sacred Forest Meadow",
+        "region": "",
+        "entrances": [
+            {
+                "id": "0x000",
+                "name": "Forest Meadow Exit to Lost Woods",
+                "spoilerLog_id": "SFM Entryway -> LW Beyond Mido",
+                "description": "Tree Trunk exit to the south of the Meadow Labrynth.",
+                "type": "Overworld",
+                "image": "",
+                "requirements": []
+            }
+        ]
+        },
+        {
+        "location_id": "CME",
+        "location_name": "Castle Market Entrance",
+        "region": "Castle",
+        "entrances": [
+            {
+                "id": "0x000",
+                "name": "Castle Market Exit to Hyrule Field",
+                "spoilerLog_id": "Market Entrance -> Hyrule Field",
+                "description": "Exit through bridge door towards Hyrule Field",
+                "type": "Overworld",
+                "image": "",
+                "requirements": ["Daytime_as_Child"]
+            },
+            {
+                "id": "0x000",
+                "name": "Entrance to Market",
+                "spoilerLog_id": "Market Entrance -> Market",
+                "description": "Exit through bridge door towards Hyrule Field",
+                "type": "Overworld",
+                "image": "",
+                "requirements": ["Daytime_as_Child"]
+            }
+        ]
+        }
+    ]
+}
+
